@@ -1,0 +1,48 @@
+{
+  "name": "vertrilab-web-audit-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI and stdio MCP server that audits any public URL for CRO, mobile viewport readiness, render-blocking scripts, JSON-LD schema types, security headers, and 50+ technologies.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Liam Olse",
+  "homepage": "https://vertrilab.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/openfield-liam/vertrilab-web-audit-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/openfield-liam/vertrilab-web-audit-mcp/issues"
+  },
+  "mcpName": "io.github.openfield-liam/vertrilab-web-audit-mcp",
+  "bin": {
+    "vertrilab-audit": "./bin/cli.js",
+    "vertrilab-mcp": "./bin/mcp.js"
+  },
+  "exports": {
+    ".": "./src/scanner.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "server.json",
+    "LICENSE",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "cro",
+    "seo",
+    "web-audit",
+    "tech-stack",
+    "json-ld",
+    "security-headers",
+    "vertrilab"
+  ],
+  "scripts": {
+    "test": "node --test test/unit.test.js"
+  }
+}
