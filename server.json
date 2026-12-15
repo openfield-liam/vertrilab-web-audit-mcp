@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.openfield-liam/vertrilab-web-audit-mcp",
+  "description": "Zero-dependency CRO, JSON-LD, security header, and 50+ tech stack web audit MCP server.",
+  "repository": {
+    "url": "https://github.com/openfield-liam/vertrilab-web-audit-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "vertrilab-web-audit-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
